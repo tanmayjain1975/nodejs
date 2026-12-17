@@ -31,7 +31,8 @@ const userRequestHandler = (req, res) => {
         req.on('end', () => {
             const fullbody = Buffer.concat(body).toString();
             console.log(fullbody);
-            const params = new URLSearchParams(fullbody);
+            const params = new URLSearchParams(fullbody); ls
+            
             const bodyObject = {};
             for(const [key, val] of params.entries()){
                 bodyObject[key] = val;
