@@ -17,7 +17,7 @@ const registeredHomes = [];
 hostRouter.post("/add-home", (req, res, next) => {
   console.log('Home Registration successful for:', req.body);
   registeredHomes.push(req.body);
-  res.render('homeAdded', {pageTitle: 'Home Added Successfully', currentPage: 'homeAdded'});
+  res.redirect('/');
 })
 
 exports.hostRouter = hostRouter;
